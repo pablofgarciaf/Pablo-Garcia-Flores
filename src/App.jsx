@@ -12,6 +12,7 @@ import SystemsTab from './components/tabs/SystemsTab';
 import ReferencesTab from './components/tabs/ReferencesTab';
 import ChatTab from './components/tabs/ChatTab';
 import BottomNav from './components/BottomNav';
+import NetworkBackground from './components/NetworkBackground';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('profile');
@@ -51,7 +52,7 @@ export default function App() {
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden relative">
       {/* Background Architectural Layer & Dynamic Gradient Overlay */}
-      <div className="bg-buildings"></div>
+      <NetworkBackground />
       <div className="bg-overlay"></div>
 
       <BottomNav activeTab={activeTab} setActiveTab={setActiveTab} />
