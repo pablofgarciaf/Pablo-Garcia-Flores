@@ -8,14 +8,13 @@ const navItems = [
   { id: 'experience', icon: Briefcase, label: 'Trayectoria', badge: '15 años' },
   { id: 'systems', icon: Cpu, label: 'Habilidades', badge: 'Perfil' },
   { id: 'references', icon: UserCheck, label: 'Referencias', badge: 'Avales' },
-  { id: 'assistant', icon: Bot, label: 'SinergIA Asistente', badge: 'Nuevo' },
 ];
 
 export default function Sidebar({ activeTab, setActiveTab, theme, setTheme }) {
   return (
     <aside className="glass-panel glass-panel-strong hidden lg:flex flex-col h-full max-h-full overflow-hidden relative rounded-3xl border border-white/10">
       {/* Desktop Theme Toggle */}
-      <div className="absolute top-5 right-5 z-20">
+      <div className="absolute top-8 left-5 z-20">
         <button
           onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
           className="p-2 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl text-white transition-all hover:scale-105 active:scale-95 shadow-md"
@@ -26,11 +25,21 @@ export default function Sidebar({ activeTab, setActiveTab, theme, setTheme }) {
         </button>
       </div>
 
+      <button
+        type="button"
+        onClick={() => setActiveTab('assistant')}
+        className="absolute top-8 right-5 z-20 w-9 h-9 rounded-xl border border-sky-400/30 bg-sky-500/10 text-sky-300 hover:bg-sky-500/20 hover:border-sky-300/50 transition-all flex items-center justify-center"
+        title="Abrir SinergIA Asistente"
+        aria-label="Abrir SinergIA Asistente"
+      >
+        <Bot className="w-4 h-4" />
+      </button>
+
       <div className="p-5 lg:p-6 flex flex-col h-full overflow-y-auto custom-scrollbar">
         <div>
           {/* Executive Profile Avatar Header */}
           {/* Executive Profile Avatar Header */}
-          <div className="pt-1 pb-5 border-b border-white/10 mb-5 flex flex-col items-center text-center">
+          <div className="pt-1 pb-5 border-b border-white/10 mb-5 flex flex-col items-center text-center relative">
             <button type="button" onClick={handleDownloadCV} aria-label="Descargar CV haciendo clic en la foto" className="w-24 h-24 lg:w-26 lg:h-26 rounded-full overflow-hidden border-4 border-dynamic-avatar shadow-[0_0_20px_rgba(56,189,248,0.3)] relative group mb-3 cursor-pointer hover:scale-105 transition-transform">
               <img
                 src="/foto.png"
