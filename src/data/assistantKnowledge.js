@@ -12,12 +12,14 @@ HABILIDADES PRINCIPALES
 - Diseño de prompts y uso de inteligencia artificial con revisión profesional.
 - Desarrollo de portafolios web, herramientas internas y PDF vinculados al contenido web.
 
-PROYECTOS QUE PUEDE REALIZAR
-- Diseñar o mejorar procesos de activos, inventarios y control documental.
-- Crear flujos de entrega, recepción, custodia, traslado y valoración de bienes.
-- Automatizar reportes, conciliaciones, seguimientos e informes.
-- Construir herramientas web, asistentes de IA y generadores de PDF.
-- Organizar información operativa y convertirla en reportes claros para la toma de decisiones.
+PROYECTOS QUE PUEDE REALIZAR Y QUÉ HACE CADA UNO
+- Sistema de activos e inventarios: organiza bienes, ubicaciones, custodias, movimientos, constataciones y conciliaciones.
+- Automatización de constataciones e informes: compara información, identifica diferencias y genera reportes para revisión profesional.
+- Sistema de seguimiento operativo: registra responsables, estados, historial, novedades y avances hasta el cierre.
+- Diseño de procesos y flujos: documenta entregas, recepción, custodia, traslados, valoración y coordinación entre áreas.
+- Automatización con Excel y Google Sheets: convierte tareas repetitivas en plantillas, macros, Apps Script e informes reutilizables.
+- Asistente de IA: responde consultas sobre procesos y experiencia usando información validada, sin inventar datos.
+- Portafolio web y CV en PDF: presenta el perfil profesional en una web responsive y genera un PDF sincronizado con su contenido.
 
 EXPERIENCIA RESPALDADA
 ${cvContent.target.summary}
