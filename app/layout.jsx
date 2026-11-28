@@ -3,11 +3,11 @@ import '../src/App.css';
 
 export const metadata = {
   metadataBase: new URL('https://pablo-garcia-flores.vercel.app'),
-  title: 'Pablo García Flores | Gestión de activos y procesos',
+  title: 'Pablo García Flores | Gestión de procesos y activos',
   description: 'Perfil profesional de Pablo García Flores: gestión de activos, control operativo, trazabilidad y automatización de procesos.',
   robots: { index: true, follow: true },
   openGraph: {
-    title: 'Pablo García Flores | Gestión de activos y procesos',
+    title: 'Pablo García Flores | Gestión de procesos y activos',
     description: 'Experiencia en gestión patrimonial, control de inventarios, validación contractual y automatización operativa.',
     images: ['/og-preview.png'],
     type: 'website',
