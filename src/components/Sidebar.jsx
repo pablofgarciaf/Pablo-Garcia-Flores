@@ -54,7 +54,8 @@ export default function Sidebar({ activeTab, setActiveTab, theme, setTheme }) {
             </h1>
 
             <p className="text-[10px] font-bold tracking-[0.15em] uppercase text-dynamic-role mb-2.5">
-              Ing. Administración de Empresas
+              <span className="block">Ing. Administración</span>
+              <span className="block">de Empresas</span>
             </p>
 
           </div>
