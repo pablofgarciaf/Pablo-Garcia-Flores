@@ -34,7 +34,7 @@ export default function App() {
   const renderTabContent = () => {
     switch (activeTab) {
       case 'profile':
-        return <ProfileTab />;
+        return <ProfileTab setActiveTab={setActiveTab} />;
       case 'experience':
         return <ExperienceTab />;
       case 'systems':

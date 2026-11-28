@@ -1,9 +1,9 @@
 import React from 'react';
-import { MapPin, ShieldCheck, Award, FileCheck, Cpu, CheckCircle2, Sparkles, BrainCircuit } from 'lucide-react';
+import { MapPin, ShieldCheck, Award, FileCheck, Cpu, CheckCircle2, Sparkles, BrainCircuit, Bot } from 'lucide-react';
 import { cvContent } from '../../data/cvContent';
 import { handleDownloadCV } from '../../utils/pdfGenerator';
 
-export default function ProfileTab() {
+export default function ProfileTab({ setActiveTab }) {
   return (
     <div className="animate-in fade-in slide-in-from-bottom-4 duration-700 flex flex-col justify-between h-full">
       <div>
@@ -11,15 +11,26 @@ export default function ProfileTab() {
         <div className="block lg:hidden executive-card p-6 rounded-3xl mb-6 flex flex-col items-center text-center relative overflow-hidden group border-sky-400/30">
           <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-sky-500 via-blue-500 to-purple-500"></div>
 
-          {/* Centered Avatar Image */}
-          <button type="button" onClick={handleDownloadCV} aria-label="Descargar CV haciendo clic en la foto" className="w-32 h-32 rounded-full overflow-hidden border-4 border-dynamic-avatar shadow-[0_0_30px_rgba(56,189,248,0.35)] relative mb-4 cursor-pointer hover:scale-105 transition-transform">
-            <img
-              src="/foto.png"
-              alt="Pablo Fabricio García Flores"
-              className="w-full h-full object-cover"
-            />
-            <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-full"></div>
-          </button>
+          {/* Photo and mobile-only SinergIA shortcut */}
+          <div className="flex items-center justify-center gap-3 mb-4">
+            <button type="button" onClick={handleDownloadCV} aria-label="Descargar CV haciendo clic en la foto" className="w-32 h-32 rounded-full overflow-hidden border-4 border-dynamic-avatar shadow-[0_0_30px_rgba(56,189,248,0.35)] relative cursor-pointer hover:scale-105 transition-transform">
+              <img
+                src="/foto.png"
+                alt="Pablo Fabricio García Flores"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-full"></div>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab('assistant')}
+              aria-label="Abrir SinergIA Asistente"
+              title="Abrir SinergIA Asistente"
+              className="lg:hidden h-11 w-11 shrink-0 flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-300 shadow-sm transition-all hover:bg-sky-500/20 active:scale-95"
+            >
+              <Bot className="h-5 w-5" />
+            </button>
+          </div>
 
           <h1 className="text-2xl font-black heading-main tracking-tight mb-1">
             Pablo Fabricio<br />García Flores
