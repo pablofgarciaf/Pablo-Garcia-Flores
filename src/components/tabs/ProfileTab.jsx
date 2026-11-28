@@ -12,7 +12,7 @@ export default function ProfileTab({ setActiveTab }) {
           <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-sky-500 via-blue-500 to-purple-500"></div>
 
           {/* Photo and mobile-only SinergIA shortcut */}
-          <div className="relative flex w-full items-center justify-center mb-4">
+          <div className="flex w-full items-center justify-center mb-4">
             <button type="button" onClick={handleDownloadCV} aria-label="Descargar CV haciendo clic en la foto" className="w-32 h-32 rounded-full overflow-hidden border-4 border-dynamic-avatar shadow-[0_0_30px_rgba(56,189,248,0.35)] relative cursor-pointer hover:scale-105 transition-transform">
               <img
                 src="/foto.png"
@@ -20,15 +20,6 @@ export default function ProfileTab({ setActiveTab }) {
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 ring-1 ring-inset ring-white/20 rounded-full"></div>
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveTab('assistant')}
-              aria-label="Abrir SinergIA Asistente"
-              title="Abrir SinergIA Asistente"
-              className="lg:hidden absolute left-[calc(50%+76px)] top-1/2 h-11 w-11 -translate-y-1/2 flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-300 shadow-sm transition-all hover:bg-sky-500/20 active:scale-95"
-            >
-              <Bot className="h-5 w-5" />
             </button>
           </div>
 
@@ -49,6 +40,15 @@ export default function ProfileTab({ setActiveTab }) {
               <BrainCircuit className="w-3.5 h-3.5 text-purple-400" />
               <span>Datos & Automatización</span>
             </div>
+            <button
+              type="button"
+              onClick={() => setActiveTab('assistant')}
+              aria-label="Abrir SinergIA Asistente"
+              title="Abrir SinergIA Asistente"
+              className="lg:hidden h-8 w-8 inline-flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-300 shadow-sm transition-all hover:bg-sky-500/20 active:scale-95"
+            >
+              <Bot className="h-4 w-4" />
+            </button>
           </div>
         </div>
 
