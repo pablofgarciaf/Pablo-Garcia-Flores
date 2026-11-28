@@ -12,7 +12,7 @@ const navItems = [
 
 export default function Sidebar({ activeTab, setActiveTab, theme, setTheme }) {
   return (
-    <aside className="glass-panel hidden lg:flex flex-col h-full max-h-full overflow-hidden relative rounded-3xl">
+    <aside className="bg-white/10 dark:bg-slate-900/40 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] hidden lg:flex flex-col h-full max-h-full overflow-hidden relative rounded-3xl">
       {/* Desktop Theme Toggle */}
       <div className="absolute top-8 left-5 z-20">
         <button
