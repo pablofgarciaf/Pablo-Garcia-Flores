@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sun, Moon, Download } from 'lucide-react';
+import { Sun, Moon, Download, Bot } from 'lucide-react';
 import { handleDownloadCV } from '../utils/pdfGenerator';
 
 export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab }) {
@@ -16,10 +16,11 @@ export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab 
       {/* Top Header Bar */}
       <div className="h-14 px-4 flex items-center justify-between">
         {/* Left Side: Name, Title & Animated Photo Avatar */}
-        <button
-          onClick={() => setActiveTab('profile')}
-          className="text-left focus:outline-none group flex items-center gap-2"
-        >
+        <div className="flex min-w-0 items-center gap-2">
+          <button
+            onClick={() => setActiveTab('profile')}
+            className="text-left focus:outline-none group flex min-w-0 items-center gap-2"
+          >
           {/* Animated Avatar */}
           <div className={`rounded-full overflow-hidden border border-sky-400/50 shadow-md shrink-0 transition-all duration-500 ease-in-out ${activeTab === 'profile'
             ? 'w-0 h-0 opacity-0 scale-50 pointer-events-none'
@@ -36,7 +37,18 @@ export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab 
               Ing. Administración de Empresas
             </p>
           </div>
-        </button>
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab('assistant')}
+            className="h-10 min-w-10 shrink-0 px-1.5 flex flex-col items-center justify-center gap-0.5 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/30 rounded-xl text-white transition-all active:scale-95 shadow-sm"
+            title="Abrir SinergIA Asistente"
+            aria-label="Abrir SinergIA Asistente"
+          >
+            <Bot className="w-3.5 h-3.5 text-sky-300" />
+            <span className="text-[8px] leading-none font-extrabold tracking-wide">IA</span>
+          </button>
+        </div>
 
         {/* Right Side: PDF + Theme Toggle */}
         <div className="flex items-center gap-2">

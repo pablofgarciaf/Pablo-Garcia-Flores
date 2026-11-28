@@ -1,5 +1,5 @@
 import React from 'react';
-import { Bot, BriefcaseBusiness, Cpu, Home, MessageCircle, UserRound } from 'lucide-react';
+import { BriefcaseBusiness, Cpu, Home, MessageCircle, UserRound } from 'lucide-react';
 import { WHATSAPP_LINK } from '../utils/constants';
 
 const items = [
@@ -15,9 +15,6 @@ export default function BottomNav({ activeTab, setActiveTab }) {
       {items.slice(0, 1).map(({ id, label, Icon }) => <button key={id} type="button" onClick={() => setActiveTab(id)} className={`bottom-app-nav__item ${activeTab === id ? 'is-active' : ''}`} aria-current={activeTab === id ? 'page' : undefined}>
         <Icon className="h-4 w-4" /><span>{label}</span>
       </button>)}
-      <button type="button" onClick={() => setActiveTab('assistant')} className={`bottom-app-nav__item ${activeTab === 'assistant' ? 'is-active' : ''}`} aria-current={activeTab === 'assistant' ? 'page' : undefined} aria-label="Abrir SinergIA Asistente">
-        <Bot className="h-4 w-4" /><span>IA</span>
-      </button>
       {items.slice(1, 2).map(({ id, label, Icon }) => <button key={id} type="button" onClick={() => setActiveTab(id)} className={`bottom-app-nav__item ${activeTab === id ? 'is-active' : ''}`} aria-current={activeTab === id ? 'page' : undefined}>
         <Icon className="h-4 w-4" /><span>{label}</span>
       </button>)}
