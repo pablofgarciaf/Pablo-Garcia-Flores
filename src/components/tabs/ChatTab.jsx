@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Bot, Loader2, Send } from 'lucide-react';
 
 const welcome = 'Soy Pablo IA. Puedo responder sobre mi experiencia, activos, procesos, automatización, IA, Excel, Apps Script, proyectos web y el CV. Si algo no está documentado, te lo diré sin inventar.';
+const offlineMessage = 'SinergIA Tech está temporalmente deshabilitado. Para continuar, puedes comunicarte por uno de los medios directos disponibles en este portafolio.';
 
 export default function ChatTab({ messages, setMessages }) {
   const [inputValue, setInputValue] = useState('');
@@ -31,7 +32,7 @@ export default function ChatTab({ messages, setMessages }) {
       setMessages((current) => [...current, { role: 'assistant', text: result.answer }]);
     } catch (error) {
       console.error('Error del asistente:', error);
-      setMessages((current) => [...current, { role: 'assistant', text: 'No pude responder en este momento. Intenta nuevamente en unos segundos.' }]);
+      setMessages((current) => [...current, { role: 'assistant', text: offlineMessage }]);
     } finally { setIsGenerating(false); }
   };
 
