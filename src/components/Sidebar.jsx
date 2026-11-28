@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sun, Moon, User, Briefcase, Cpu, UserCheck, Download, Globe, Mail, Phone, MessageCircle } from 'lucide-react';
+import { Sun, Moon, User, Briefcase, Cpu, UserCheck, Download, Globe, Mail, Phone, MessageCircle, Bot } from 'lucide-react';
 import { handleDownloadCV } from '../utils/pdfGenerator';
 import { LINKEDIN_URL, MAIL_TO_LINK, PHONE_NUMBER, WHATSAPP_LINK } from '../utils/constants';
 
@@ -8,6 +8,7 @@ const navItems = [
   { id: 'experience', icon: Briefcase, label: 'Trayectoria', badge: '15 años' },
   { id: 'systems', icon: Cpu, label: 'Habilidades', badge: 'Perfil' },
   { id: 'references', icon: UserCheck, label: 'Referencias', badge: 'Avales' },
+  { id: 'assistant', icon: Bot, label: 'SinergIA Asistente', badge: 'Nuevo' },
 ];
 
 export default function Sidebar({ activeTab, setActiveTab, theme, setTheme }) {

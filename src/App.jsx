@@ -10,11 +10,13 @@ import ProfileTab from './components/tabs/ProfileTab';
 import ExperienceTab from './components/tabs/ExperienceTab';
 import SystemsTab from './components/tabs/SystemsTab';
 import ReferencesTab from './components/tabs/ReferencesTab';
+import ChatTab from './components/tabs/ChatTab';
 import BottomNav from './components/BottomNav';
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('profile');
   const [theme, setTheme] = useState('dark');
+  const [messages, setMessages] = useState([]);
   const mainRef = useRef(null);
 
   useEffect(() => {
@@ -39,6 +41,8 @@ export default function App() {
         return <SystemsTab />;
       case 'references':
         return <ReferencesTab />;
+      case 'assistant':
+        return <ChatTab messages={messages} setMessages={setMessages} />;
       default:
         return <ProfileTab />;
     }
