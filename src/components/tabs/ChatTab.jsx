@@ -8,7 +8,7 @@ export default function ChatTab({ messages, setMessages }) {
   const [questionCount, setQuestionCount] = useState(0);
   const chatEndRef = useRef(null);
   
-  const apiKey = import.meta.env.GROQ_API_KEY || '';
+  const apiKey = process.env.NEXT_PUBLIC_GROQ_API_KEY || '';
 
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
