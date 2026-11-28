@@ -78,9 +78,9 @@
   --accent-glow: rgba(2, 132, 199, 0.2);
 
   /* ---> COLORES DINÁMICOS PARA TEXTOS Y FOTO (MODO CLARO) <--- */
-  --color-dynamic-role: #0369a1; /* sky-700 (Azul Rey) */
-  --color-dynamic-badge: #0369a1; /* sky-700 (Azul Rey) */
-  --color-dynamic-avatar: rgba(3, 105, 161, 0.8); /* sky-700/80 */
+  --color-dynamic-role: #0f5666; /* Azul petróleo */
+  --color-dynamic-badge: #0f5666; /* Azul petróleo */
+  --color-dynamic-avatar: rgba(15, 86, 102, 0.8); /* Azul petróleo */
 
   --scrollbar-thumb: rgba(15, 23, 42, 0.15);
   --scrollbar-thumb-hover: rgba(15, 23, 42, 0.3);
@@ -271,7 +271,7 @@ body {
 
 .theme-light .text-sky-400,
 .theme-light .text-sky-300 {
-  color: #0284c7 !important;
+  color: #0f5666 !important;
 }
 
 .theme-light .border-slate-700 {
