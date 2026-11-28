@@ -1,9 +1,9 @@
 import React from 'react';
-import { MapPin, ShieldCheck, Award, FileCheck, Cpu, CheckCircle2, Sparkles, BrainCircuit, Bot, Sun, Moon } from 'lucide-react';
+import { MapPin, ShieldCheck, Award, FileCheck, Cpu, CheckCircle2, Sparkles, BrainCircuit, Bot } from 'lucide-react';
 import { cvContent } from '../../data/cvContent';
 import { handleDownloadCV } from '../../utils/pdfGenerator';
 
-export default function ProfileTab({ setActiveTab, theme, setTheme }) {
+export default function ProfileTab({ setActiveTab }) {
   return (
     <div className="animate-in fade-in slide-in-from-bottom-4 duration-700 flex flex-col justify-between h-full">
       <div>
@@ -13,15 +13,6 @@ export default function ProfileTab({ setActiveTab, theme, setTheme }) {
 
           {/* Photo and mobile-only SinergIA shortcut */}
           <div className="relative flex w-full items-center justify-center mb-4">
-            <button
-              type="button"
-              onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-              aria-label="Cambiar tema"
-              title="Cambiar tema"
-              className="absolute left-1 top-1/2 h-11 w-11 -translate-y-1/2 flex items-center justify-center rounded-xl bg-white/5 theme-light:bg-black/5 border border-white/15 theme-light:border-slate-300 text-white theme-light:text-slate-800 shadow-sm transition-all hover:bg-white/10 active:scale-95"
-            >
-              {theme === 'dark' ? <Sun className="h-5 w-5 text-amber-300" /> : <Moon className="h-5 w-5 text-sky-600" />}
-            </button>
             <button type="button" onClick={handleDownloadCV} aria-label="Descargar CV haciendo clic en la foto" className="w-32 h-32 rounded-full overflow-hidden border-4 border-dynamic-avatar shadow-[0_0_30px_rgba(56,189,248,0.35)] relative cursor-pointer hover:scale-105 transition-transform">
               <img
                 src="/foto.png"
