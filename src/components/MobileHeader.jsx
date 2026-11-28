@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sun, Moon, Download } from 'lucide-react';
+import { Download } from 'lucide-react';
 import { handleDownloadCV } from '../utils/pdfGenerator';
 
 export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab }) {
@@ -51,14 +51,6 @@ export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab 
           >
             <Download className="w-3.5 h-3.5 text-sky-300" />
             <span className="text-[8px] leading-none font-extrabold tracking-wide">PDF</span>
-          </button>
-          <button
-            onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-            className="p-2 bg-white/5 theme-light:bg-black/5 hover:bg-white/10 border border-white/15 theme-light:border-slate-300 rounded-xl text-white theme-light:text-slate-800 transition-all active:scale-95 shadow-sm"
-            title="Cambiar tema"
-            aria-label="Cambiar tema"
-          >
-            {theme === 'dark' ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-sky-600" />}
           </button>
         </div>
       </div>
