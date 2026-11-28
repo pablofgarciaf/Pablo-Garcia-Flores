@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sun, Moon, Download, Bot } from 'lucide-react';
+import { Sun, Moon, Download } from 'lucide-react';
 import { handleDownloadCV } from '../utils/pdfGenerator';
 
 export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab }) {
@@ -40,16 +40,6 @@ export default function MobileHeader({ theme, setTheme, activeTab, setActiveTab 
 
         {/* Right Side: PDF + Theme Toggle */}
         <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setActiveTab('assistant')}
-            className="h-10 min-w-10 px-1.5 flex flex-col items-center justify-center gap-0.5 bg-sky-500/10 hover:bg-sky-500/20 border border-sky-400/30 rounded-xl text-white transition-all active:scale-95 shadow-sm"
-            title="Abrir SinergIA Asistente"
-            aria-label="Abrir SinergIA Asistente"
-          >
-            <Bot className="w-3.5 h-3.5 text-sky-300" />
-            <span className="text-[8px] leading-none font-extrabold tracking-wide">IA</span>
-          </button>
           <button
             type="button"
             onClick={handleDownloadCV}
