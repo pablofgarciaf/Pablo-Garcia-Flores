@@ -76,7 +76,7 @@ export default function App() {
           />
 
           {/* Primary Viewport Content Glass Panel */}
-          <main className="glass-panel overflow-hidden flex flex-col h-full rounded-3xl relative">
+          <main className="bg-white/15 dark:bg-slate-900/30 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] overflow-hidden flex flex-col h-full rounded-3xl relative">
             <div 
               ref={mainRef}
               className="p-6 sm:p-8 lg:p-10 lg:pb-24 flex-1 overflow-y-auto custom-scrollbar scroll-smooth flex flex-col justify-between"
