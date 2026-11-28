@@ -13,19 +13,15 @@
 :root,
 .theme-dark {
   --bg-page: #030712;
-  --bg-buildings-filter: brightness(0.75) contrast(1.15) saturate(1.0);
-  --bg-overlay-gradient: linear-gradient(135deg, rgba(3, 7, 18, 0.45) 0%, rgba(15, 23, 42, 0.25) 50%, rgba(3, 7, 18, 0.5) 100%);
+  --bg-buildings-filter: brightness(0.45) contrast(1.15) saturate(0.85);
+  --bg-overlay-gradient: linear-gradient(135deg, rgba(3, 7, 18, 0.82) 0%, rgba(15, 23, 42, 0.68) 50%, rgba(3, 7, 18, 0.88) 100%);
 
-  /* ---> MODO OSCURO: TRANSPARENCIA DEL CUADRO DE CRISTAL PRINCIPAL <--- */
-  --glass-bg: rgba(15, 23, 42, 0.22);
-  --glass-bg-strong: rgba(15, 23, 42, 0.30);
-  /* Modifica este 0.22 para cambiar la transparencia */
-
-  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-bg: rgba(15, 23, 42, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.1);
   --glass-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
 
-  --card-bg: rgba(15, 23, 42, 0.35);
-  --card-bg-hover: rgba(30, 41, 59, 0.55);
+  --card-bg: rgba(15, 23, 42, 0.45);
+  --card-bg-hover: rgba(30, 41, 59, 0.65);
   --card-border: rgba(255, 255, 255, 0.08);
   --card-border-hover: rgba(56, 189, 248, 0.4);
 
@@ -36,15 +32,15 @@
 
   --accent: #38bdf8;
   --accent-light: #7dd3fc;
-  --accent-glow: rgba(56, 189, 248, 0.3);
+  --accent-glow: rgba(56, 189, 248, 0.35);
 
   /* ---> COLORES DINÁMICOS PARA TEXTOS Y FOTO <--- */
   --color-dynamic-role: #38bdf8; /* sky-400 */
   --color-dynamic-badge: #7dd3fc; /* sky-300 */
   --color-dynamic-avatar: rgba(56, 189, 248, 0.6); /* sky-400/60 */
 
-  --scrollbar-thumb: rgba(255, 255, 255, 0.18);
-  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.35);
+  --scrollbar-thumb: rgba(255, 255, 255, 0.15);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.3);
 
   --font-heading: 'Outfit', sans-serif;
   --font-body: 'Inter', sans-serif;
@@ -52,53 +48,34 @@
 
 .theme-light {
   --bg-page: #f8fafc;
-  --bg-buildings-filter: brightness(1.02) contrast(1.02) saturate(1.0);
-  --bg-overlay-gradient: linear-gradient(135deg, rgba(248, 250, 252, 0.3) 0%, rgba(241, 245, 249, 0.2) 50%, rgba(248, 250, 252, 0.32) 100%);
+  --bg-buildings-filter: brightness(1.05) contrast(1.02) saturate(0.8);
+  --bg-overlay-gradient: linear-gradient(135deg, rgba(248, 250, 252, 0.82) 0%, rgba(241, 245, 249, 0.75) 50%, rgba(248, 250, 252, 0.88) 100%);
 
-  /* ---> MODO CLARO: TRANSPARENCIA DEL CUADRO DE CRISTAL PRINCIPAL <--- */
-  --glass-bg: rgba(255, 255, 255, 0.29);
-  --glass-bg-strong: rgba(255, 255, 255, 0.38);
-  /* Modifica este 0.28 para cambiar la transparencia */
-
+  --glass-bg: rgba(255, 255, 255, 0.85);
   --glass-border: rgba(15, 23, 42, 0.08);
   --glass-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.08);
 
-  --card-bg: rgba(255, 255, 255, 0.45);
-  --card-bg-hover: rgba(255, 255, 255, 0.7);
+  --card-bg: rgba(255, 255, 255, 0.75);
+  --card-bg-hover: rgba(241, 245, 249, 0.9);
   --card-border: rgba(15, 23, 42, 0.08);
   --card-border-hover: rgba(2, 132, 199, 0.4);
 
   --text-main: #0f172a;
-  --text-heading-gradient: linear-gradient(135deg, #0f172a 0%, #030712 100%);
+  --text-heading-gradient: linear-gradient(135deg, #0f172a 0%, #334155 100%);
   --text-muted: #475569;
   --text-subtle: #64748b;
 
   --accent: #0284c7;
-  --accent-light: #38bdf8;
+  --accent-light: #0369a1;
   --accent-glow: rgba(2, 132, 199, 0.2);
 
   /* ---> COLORES DINÁMICOS PARA TEXTOS Y FOTO (MODO CLARO) <--- */
-  --color-dynamic-role: #176b7a; /* Azul petróleo claro */
-  --color-dynamic-badge: #176b7a; /* Azul petróleo claro */
-  --color-dynamic-avatar: rgba(23, 107, 122, 0.8); /* Azul petróleo claro */
+  --color-dynamic-role: #0369a1;
+  --color-dynamic-badge: #0284c7;
+  --color-dynamic-avatar: rgba(2, 132, 199, 0.7);
 
-  --scrollbar-thumb: rgba(15, 23, 42, 0.15);
-  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.3);
-
-  /* -------------------------------------------------------------------------
-     TEXTO SECUNDARIO / GRIS EN MODO CLARO
-     Modifica estos valores hexadecimales (#1e293b y #334155) para hacer las
-     letras grises aún más oscuras (más tiradas al negro) o más claras.
-     ------------------------------------------------------------------------- */
-  --text-muted: #1e293b;   /* Texto secundario (antes #475569) */
-  --text-subtle: #334155;  /* Texto de menor importancia (antes #64748b) */
-
-  --accent: #0284c7;
-  --accent-light: #0369a1;
-  --accent-glow: rgba(2, 132, 199, 0.15);
-
-  --scrollbar-thumb: rgba(15, 23, 42, 0.22);
-  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.4);
+  --scrollbar-thumb: rgba(15, 23, 42, 0.2);
+  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.35);
 }
 
 /* UTILIDADES DINÁMICAS (Se ajustan según .theme-light o .theme-dark) */
@@ -136,34 +113,29 @@ body {
 .bg-overlay {
   position: fixed;
   inset: 0;
-  z-index: 1;
-  pointer-events: none;
+  z-index: -1;
   background: var(--bg-overlay-gradient);
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
   transition: background 0.5s ease;
 }
 
 /* Utilities */
 .glass-panel {
   background: var(--glass-bg);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
   border: 1px solid var(--glass-border);
   box-shadow: var(--glass-shadow);
   border-radius: 24px;
   transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.glass-panel-strong {
-  background: var(--glass-bg-strong);
-}
-
 .executive-card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -307,10 +279,27 @@ body {
 /* Light mode overrides for sidebar button badges to make them lighter and same width */
 .theme-light .nav-button span.rounded-full {
   background-color: rgba(15, 23, 42, 0.08) !important;
-  color: #475569 !important;
+  color: #1e293b !important;
+}
+
+.theme-light .nav-button {
+  background-color: rgba(255, 255, 255, 0.34) !important;
+  color: #0f172a !important;
+  border-color: rgba(15, 23, 42, 0.12) !important;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.theme-light .nav-button:hover {
+  background-color: rgba(255, 255, 255, 0.52) !important;
+}
+
+.theme-light .nav-button.active {
+  background-color: rgba(2, 132, 199, 0.18) !important;
+  color: #073b58 !important;
+  border-color: rgba(2, 132, 199, 0.58) !important;
 }
 
 .theme-light .nav-button.active span.rounded-full {
   background-color: rgba(2, 132, 199, 0.15) !important;
-  color: #0284c7 !important;
+  color: #075985 !important;
 }

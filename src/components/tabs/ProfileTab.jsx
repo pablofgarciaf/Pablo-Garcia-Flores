@@ -52,6 +52,22 @@ export default function ProfileTab({ setActiveTab }) {
           </div>
         </div>
 
+        {/* Glassmorphism Pure Showcase Card */}
+        <div className="mb-6 p-6 rounded-3xl bg-white/10 dark:bg-slate-900/40 backdrop-blur-xl border border-white/20 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] flex items-center justify-between">
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 rounded-2xl bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-400 shadow-inner">
+              <Sparkles className="w-6 h-6 animate-pulse" />
+            </div>
+            <div>
+              <h3 className="text-lg font-black text-white">✨ Efecto Glassmorphism Activo</h3>
+              <p className="text-xs text-sky-200/80">Vidrio auténtico translúcido con desenfoque de fondo y borde de luz.</p>
+            </div>
+          </div>
+          <span className="text-xs font-mono px-3 py-1.5 rounded-xl bg-white/10 border border-white/20 text-white font-bold">
+            Frosted Glass
+          </span>
+        </div>
+
         {/* Location & AI Badges Header */}
         <div className="flex flex-wrap items-center gap-3 text-xs uppercase font-bold tracking-[0.2em] text-sky-400 mb-4">
           <span className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-400/20">

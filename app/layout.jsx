@@ -9,8 +9,22 @@ export const metadata = {
   openGraph: {
     title: 'Pablo García Flores | Gestión de procesos y activos',
     description: 'Experiencia en gestión patrimonial, control de inventarios, validación contractual y automatización operativa.',
-    images: ['/og-preview.png'],
+    url: 'https://pablo-garcia-flores.vercel.app/',
+    siteName: 'Pablo García Flores',
+    locale: 'es_EC',
     type: 'website',
+    images: [{
+      url: 'https://pablo-garcia-flores.vercel.app/og-preview.png',
+      width: 1200,
+      height: 630,
+      alt: 'Pablo García Flores | Gestión de procesos y activos',
+    }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Pablo García Flores | Gestión de procesos y activos',
+    description: 'Experiencia en gestión patrimonial, control de inventarios, validación contractual y automatización operativa.',
+    images: ['https://pablo-garcia-flores.vercel.app/og-preview.png'],
   },
 };
 
