@@ -26,7 +26,7 @@ export default function ProfileTab({ setActiveTab }) {
               onClick={() => setActiveTab('assistant')}
               aria-label="Abrir SinergIA Asistente"
               title="Abrir SinergIA Asistente"
-              className="lg:hidden absolute right-1 top-1/2 h-11 w-11 -translate-y-1/2 flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-300 shadow-sm transition-all hover:bg-sky-500/20 active:scale-95"
+              className="lg:hidden absolute left-[calc(50%+76px)] top-1/2 h-11 w-11 -translate-y-1/2 flex items-center justify-center rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-300 shadow-sm transition-all hover:bg-sky-500/20 active:scale-95"
             >
               <Bot className="h-5 w-5" />
             </button>
