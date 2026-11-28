@@ -50,9 +50,8 @@ export default function App() {
 
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden relative">
-      {/* Background architectural photo and dynamic gradient overlay */}
+      {/* Background architectural photo */}
       <div className="bg-buildings" aria-hidden="true"></div>
-      <div className="bg-overlay"></div>
 
       <BottomNav activeTab={activeTab} setActiveTab={setActiveTab} />
 
