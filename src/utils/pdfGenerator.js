@@ -125,7 +125,19 @@ const drawSidebar = (doc, width, height, photoDataUrl) => {
   y += 21;
   y = textBlock(doc, '• Ingeniería en Administración de Empresas', 20, y, sidebarWidth - 38, { size: 7.8, color: COLORS.white, lineHeight: 11 });
   y += 7;
-  textBlock(doc, '• Ingeniería en Software - UTEL México (primer período de 9, en curso; modalidad a distancia)', 20, y, sidebarWidth - 38, { size: 7.8, color: COLORS.white, lineHeight: 11 });
+  y = textBlock(doc, '• Ingeniería en Software - UTEL México (primer período de 9, en curso; modalidad a distancia)', 20, y, sidebarWidth - 38, { size: 7.8, color: COLORS.white, lineHeight: 11 });
+
+  y += 18;
+  doc.setFont('helvetica', 'bold');
+  doc.setFontSize(9.5);
+  doc.setTextColor(...COLORS.cyan);
+  doc.text('REFERENCIAS', 20, y);
+  doc.line(20, y + 5, sidebarWidth - 20, y + 5);
+  y += 21;
+  cvContent.references.forEach((reference, index) => {
+    y = textBlock(doc, `• ${reference}`, 20, y, sidebarWidth - 38, { size: 7.1, color: COLORS.white, lineHeight: 9.5 });
+    if (index < cvContent.references.length - 1) y += 7;
+  });
 };
 
 export const handleDownloadCV = async () => {
@@ -173,8 +185,6 @@ export const handleDownloadCV = async () => {
 
   y = sectionTitle(doc, 'DECLARACIÓN DE INTERÉS', x, y, contentWidth);
   y = textBlock(doc, cvContent.target.fit, x, y, contentWidth, { size: 8.7, lineHeight: 12, align: 'justify' }) + 15;
-  y = sectionTitle(doc, 'REFERENCIAS PROFESIONALES', x, y, contentWidth);
-  cvContent.references.forEach((reference, index) => { y = textBlock(doc, reference, x, y, contentWidth, { size: 8.5, lineHeight: 12, align: 'justify' }) + (index === cvContent.references.length - 1 ? 0 : 7); });
   doc.setDrawColor(203, 213, 225);
   doc.line(x, pageHeight - 48, pageWidth - 28, pageHeight - 48);
   textBlock(doc, 'Pablo Fabricio García Flores  |  Quito, Ecuador', x, pageHeight - 32, contentWidth, { size: 8, color: COLORS.muted, align: 'center' });
